@@ -15,7 +15,7 @@
 
 ### 1. Клонирование репозитория и подготовка
 ```bash
-git clone https://github.com/bezpav1981-dot
+git clone https://github.com/bezpav1981-dot/CurrencyConverter
 cd CurrencyConverter
 ```
 
